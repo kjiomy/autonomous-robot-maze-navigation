@@ -1,5 +1,23 @@
-# Godot 4+ specific ignores
-.godot/
-/android/
+
+# macOS
 .DS_Store
-Controls/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Godot
+.godot/
+
+# IDEs and editors
+.vscode/
+.idea/
